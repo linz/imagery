@@ -22409,6 +22409,28 @@
       "href": "./BJ36_5000_0201.json",
       "type": "application/json",
       "file:checksum": "122003e1a1932688b61273476e5830859883bde2a56c8d3a7d54567dc989577660ca"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-2021-2023-0.3m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-2021-2023-0.3m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waikato-2021-2023-0.3m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-2021-2023-0.3m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waikato-2021-2023-0.3m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -22437,6 +22459,9 @@
       "file:size": 9509
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.3
 }

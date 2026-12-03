@@ -7577,6 +7577,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "122069bd072b9e2ae9cef506de407bd2ed25562f58b0953595bc1f306002c9b81820"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/west-coast-2016-2017-0.3m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/west-coast-2016-2017-0.3m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "west-coast-2016-2017-0.3m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/west-coast-2016-2017-0.3m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "west-coast-2016-2017-0.3m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -7593,7 +7615,10 @@
   "gsd": 0.3,
   "created": "2023-09-09T00:00:00Z",
   "updated": "2026-03-27T02:29:04Z",
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "linz:lifecycle": "completed",
   "linz:geospatial_category": "rural-aerial-photos",
   "linz:region": "west-coast",
