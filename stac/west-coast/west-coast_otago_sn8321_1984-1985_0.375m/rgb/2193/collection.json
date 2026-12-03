@@ -2207,6 +2207,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220115fd52319e91fd510c97b5f98ab48757dcbcaa31041f353b51912b0b2ac1ee4"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/west-coast-otago-sn8321-1984-1985-0.375m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/west-coast-otago-sn8321-1984-1985-0.375m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "west-coast-otago-sn8321-1984-1985-0.375m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/west-coast-otago-sn8321-1984-1985-0.375m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "west-coast-otago-sn8321-1984-1985-0.375m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -2229,7 +2251,10 @@
   },
   "created": "2023-09-11T02:25:24Z",
   "updated": "2026-06-22T02:04:41Z",
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "assets": {
     "capture_area": {
       "href": "./capture-area.geojson",
