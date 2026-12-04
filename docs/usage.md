@@ -8,34 +8,6 @@ The STAC Catalog, https://nz-imagery.s3-ap-southeast-2.amazonaws.com/catalog.jso
 
 > **_Note:_** The files in the _nz-imagery_ bucket can be accessed via `s3://nz-imagery` or `https://nz-imagery.s3-ap-southeast-2.amazonaws.com/`.
 
-## Get the web map service links
-
-Most RGB imagery Collections also link to the dataset's [LINZ Basemaps](https://basemaps.linz.govt.nz/) web map services, using the [web-map-links](https://github.com/stac-extensions/web-map-links) STAC extension. This lets you view a dataset in a web map or GIS application without downloading any TIFFs.
-
-From the Collection, e.g. `stac/wellington/wellington_2021_0.075m/rgb/2193/collection.json`, look for links with a `rel` of `xyz` or `wmts` in the `links` list:
-
-```json
-{
-  "rel": "xyz",
-  "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2021-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=...",
-  "type": "image/webp",
-  "title": "Basemaps XYZ (WebMercatorQuad)"
-},
-{
-  "rel": "wmts",
-  "type": "application/xml",
-  "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2021-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=...",
-  "wmts:layer": "wellington-2021-0.075m",
-  "wmts:encoding": "rest",
-  "title": "Basemaps WMTS (NZTM2000Quad)"
-}
-```
-
-- **XYZ** (Web Mercator) is suited to web mapping libraries such as Leaflet or OpenLayers.
-- **WMTS** is available in both NZTM2000Quad and WebMercatorQuad and is suited to GIS applications such as QGIS or ArcGIS Pro.
-
-> **_Note:_** Near-infrared Collections, and a small number of datasets that are not published on LINZ Basemaps, do not have these links.
-
 ### Manually navigate through the STAC Catalog to a get a TIFF
 
 This is an example using the "Wellington 0.075m Urban Aerial Photos (2021)" dataset.
@@ -73,6 +45,35 @@ This is an example using the "Wellington 0.075m Urban Aerial Photos (2021)" data
 4. In this case, the TIFF can be accessed from `https://nz-imagery.s3-ap-southeast-2.amazonaws.com/wellington/wellington_2021_0.075m/rgb/2193/BQ31_500_040071.tiff`
 
 > **_Note:_** Our TIFF files and STAC Item files use the same base name. Having the link to the STAC Item, you can determine the TIFF link by changing its suffix from `.json` to `.tiff`.
+
+
+### Get the web map service links
+
+Most RGB imagery Collections also link to the dataset's [LINZ Basemaps](https://basemaps.linz.govt.nz/) web map services, using the [web-map-links](https://github.com/stac-extensions/web-map-links) STAC extension. This lets you view a dataset in a web map or GIS application without downloading any TIFFs.
+
+From the Collection, e.g. `stac/wellington/wellington_2021_0.075m/rgb/2193/collection.json`, look for links with a `rel` of `xyz` or `wmts` in the `links` list:
+
+```json
+{
+  "rel": "xyz",
+  "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2021-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=...",
+  "type": "image/webp",
+  "title": "Basemaps XYZ (WebMercatorQuad)"
+},
+{
+  "rel": "wmts",
+  "type": "application/xml",
+  "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2021-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=...",
+  "wmts:layer": "wellington-2021-0.075m",
+  "wmts:encoding": "rest",
+  "title": "Basemaps WMTS (NZTM2000Quad)"
+}
+```
+
+- **XYZ** (Web Mercator) is suited to web mapping libraries such as Leaflet or OpenLayers.
+- **WMTS** is available in both NZTM2000Quad and WebMercatorQuad and is suited to GIS applications such as QGIS or ArcGIS Pro.
+
+> **_Note:_** Near-infrared Collections, and a small number of datasets that are not published on LINZ Basemaps, do not have these links.
 
 ## STAC Browser
 
