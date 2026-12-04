@@ -191,6 +191,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220cb50996ba91705093a0a23d4ad4415fce9b16244949bb39190e69c4887e0f123"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/cardrona-2025-0.05m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/cardrona-2025-0.05m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "cardrona-2025-0.05m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/cardrona-2025-0.05m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "cardrona-2025-0.05m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -205,7 +227,7 @@
   "linz:slug": "cardrona_2025_0.05m",
   "gsd": 0.05,
   "created": "2025-11-18T01:40:33Z",
-  "updated": "2026-07-31T03:39:57Z",
+  "updated": "2026-12-03T21:03:11Z",
   "linz:geographic_description": "Cardrona",
   "extent": {
     "spatial": { "bbox": [[168.9877631, -44.8963418, 169.0328854, -44.8571223]] },
@@ -222,5 +244,8 @@
       "file:size": 1368
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

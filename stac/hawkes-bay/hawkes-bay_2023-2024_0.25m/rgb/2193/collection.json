@@ -11609,6 +11609,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12205ce43a5ef552501294d5e7bd8732c6306f0f09424616ad00416c56017682fba4"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-2023-2024-0.25m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-2023-2024-0.25m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hawkes-bay-2023-2024-0.25m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-2023-2024-0.25m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hawkes-bay-2023-2024-0.25m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -11621,7 +11643,7 @@
   "linz:region": "hawkes-bay",
   "linz:security_classification": "unclassified",
   "created": "2024-02-08T08:54:38Z",
-  "updated": "2026-06-25T02:00:00Z",
+  "updated": "2026-12-03T21:02:42Z",
   "linz:slug": "hawkes-bay_2023-2024_0.25m",
   "extent": {
     "spatial": { "bbox": [[176.0343987, -40.4678951, 178.0260432, -38.5360339]] },
@@ -11638,6 +11660,9 @@
       "file:size": 7331
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.25
 }

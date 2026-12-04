@@ -143,6 +143,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220b4023a60590146d48dea62ecaadbe63fc114b305c9632b36cdd9751d5807fb9b"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-sn1056-1958-0.25m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-sn1056-1958-0.25m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waikato-sn1056-1958-0.25m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-sn1056-1958-0.25m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waikato-sn1056-1958-0.25m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -158,7 +180,7 @@
   "linz:event_name": "Waikato Flood",
   "gsd": 0.25,
   "created": "2026-06-24T04:01:43Z",
-  "updated": "2026-06-24T04:01:43Z",
+  "updated": "2026-12-03T21:03:41Z",
   "linz:historic_survey_number": "SN1056",
   "extent": {
     "spatial": { "bbox": [[174.9741258, -37.6513778, 175.2036008, -37.1973857]] },
@@ -175,5 +197,8 @@
       "file:size": 22317
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

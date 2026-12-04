@@ -1955,6 +1955,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "122016267232b2031adf5d899f2c2b5ba778bba2b54007d9ead2896c1952b5ddbe45"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/northland-sn11472-1988-0.315m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/northland-sn11472-1988-0.315m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "northland-sn11472-1988-0.315m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/northland-sn11472-1988-0.315m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "northland-sn11472-1988-0.315m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -1969,7 +1991,7 @@
   "linz:slug": "northland_sn11472_1988_0.315m",
   "gsd": 0.315,
   "created": "2026-09-14T22:38:21Z",
-  "updated": "2026-09-14T22:38:21Z",
+  "updated": "2026-12-03T21:03:08Z",
   "linz:historic_survey_number": "SN11472",
   "extent": {
     "spatial": { "bbox": [[173.9332806, -36.7219174, 174.5763191, -36.0711629]] },
@@ -1986,5 +2008,8 @@
       "file:size": 43439
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

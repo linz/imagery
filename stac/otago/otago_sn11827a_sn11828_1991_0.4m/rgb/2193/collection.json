@@ -227,6 +227,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220b468f62d28c682e3f1f067fb6dabfc03b346f3595d5784aa4861198ee9baa855"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-sn11827a-sn11828-1991-0.4m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-sn11827a-sn11828-1991-0.4m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "otago-sn11827a-sn11828-1991-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-sn11827a-sn11828-1991-0.4m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "otago-sn11827a-sn11828-1991-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -241,7 +263,7 @@
   "linz:slug": "otago_sn11827a_sn11828_1991_0.4m",
   "gsd": 0.4,
   "created": "2026-01-15T23:15:05Z",
-  "updated": "2026-01-15T23:15:05Z",
+  "updated": "2026-12-03T21:03:13Z",
   "linz:historic_survey_number": "SN11827A_SN11828",
   "extent": {
     "spatial": { "bbox": [[170.4101341, -45.1088674, 170.9650611, -44.7750888]] },
@@ -258,5 +280,8 @@
       "file:size": 5787
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

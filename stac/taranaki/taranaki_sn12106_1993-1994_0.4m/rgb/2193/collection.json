@@ -1727,6 +1727,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12201ec2a1f200ae48ec4cf0577c495a2bc5f7bdcb4c1461c0cb5fed6a137697f565"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-sn12106-1993-1994-0.4m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-sn12106-1993-1994-0.4m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "taranaki-sn12106-1993-1994-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-sn12106-1993-1994-0.4m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "taranaki-sn12106-1993-1994-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -1741,7 +1763,7 @@
   "linz:slug": "taranaki_sn12106_1993-1994_0.4m",
   "gsd": 0.4,
   "created": "2025-11-12T01:54:05Z",
-  "updated": "2026-08-10T04:02:23Z",
+  "updated": "2026-12-03T21:03:24Z",
   "linz:historic_survey_number": "SN12106",
   "extent": {
     "spatial": { "bbox": [[173.6951122, -39.9290771, 175.0828484, -38.6936157]] },
@@ -1758,5 +1780,8 @@
       "file:size": 4412
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

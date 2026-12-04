@@ -251,6 +251,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "122077c074be70e6895045f4af88f3fcf60a5b4f41123d3bb303812b4012c57f8846"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waitomo-2025-0.125m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waitomo-2025-0.125m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waitomo-2025-0.125m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waitomo-2025-0.125m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waitomo-2025-0.125m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -265,7 +287,7 @@
   "linz:slug": "waitomo_2025_0.125m",
   "gsd": 0.125,
   "created": "2026-06-08T02:42:41Z",
-  "updated": "2026-06-08T02:42:41Z",
+  "updated": "2026-12-03T21:03:48Z",
   "linz:geographic_description": "Waitomo",
   "extent": {
     "spatial": { "bbox": [[174.5992552, -38.7297084, 175.3961843, -38.1099222]] },
@@ -282,5 +304,8 @@
       "file:size": 4032
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }
