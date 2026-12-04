@@ -46,7 +46,6 @@ This is an example using the "Wellington 0.075m Urban Aerial Photos (2021)" data
 
 > **_Note:_** Our TIFF files and STAC Item files use the same base name. Having the link to the STAC Item, you can determine the TIFF link by changing its suffix from `.json` to `.tiff`.
 
-
 ### Get the web map service links
 
 Most RGB imagery Collections also link to the dataset's [LINZ Basemaps](https://basemaps.linz.govt.nz/) web map services, using the [web-map-links](https://github.com/stac-extensions/web-map-links) STAC extension. This lets you view a dataset in a web map or GIS application without downloading any TIFFs.
