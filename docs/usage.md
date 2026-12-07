@@ -48,9 +48,16 @@ This is an example using the "Wellington 0.075m Urban Aerial Photos (2021)" data
 
 ## Get the web map service links
 
-Most RGB imagery Collections also link to the dataset's [LINZ Basemaps](https://basemaps.linz.govt.nz/) web map services, using the [web-map-links](https://github.com/stac-extensions/web-map-links) STAC extension. This lets you view a dataset in a web map or GIS application without downloading any TIFFs.
+Imagery collections that are available in [LINZ Basemaps](https://basemaps.linz.govt.nz) include links to view them, using the [web-map-links](https://github.com/stac-extensions/web-map-links) STAC extension:
 
-From the Collection, e.g. `stac/wellington/wellington_2021_0.075m/rgb/2193/collection.json`, look for links with a `rel` of `xyz` or `wmts` in the `links` list:
+| Link                            | `rel`     | Use it to                                                    |
+| ------------------------------- | --------- | ------------------------------------------------------------ |
+| Basemaps XYZ (WebMercatorQuad)  | `xyz`     | Add the imagery as an XYZ tile layer (web maps, QGIS)        |
+| Basemaps WMTS (WebMercatorQuad) | `wmts`    | Add the imagery as a WMTS layer in Web Mercator (EPSG:3857)  |
+| Basemaps WMTS (NZTM2000Quad)    | `wmts`    | Add the imagery as a WMTS layer in NZTM2000 (EPSG:2193)      |
+| View in LINZ Basemaps           | `related` | Open the dataset in the LINZ Basemaps viewer in your browser |
+
+For example, the links in [`wellington_2021_0.075m`](../stac/wellington/wellington_2021_0.075m/rgb/2193/collection.json):
 
 ```json
 {
@@ -62,17 +69,30 @@ From the Collection, e.g. `stac/wellington/wellington_2021_0.075m/rgb/2193/colle
 {
   "rel": "wmts",
   "type": "application/xml",
+  "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2021-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=...",
+  "wmts:layer": "wellington-2021-0.075m",
+  "wmts:encoding": "rest",
+  "title": "Basemaps WMTS (WebMercatorQuad)"
+},
+{
+  "rel": "wmts",
+  "type": "application/xml",
   "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2021-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=...",
   "wmts:layer": "wellington-2021-0.075m",
   "wmts:encoding": "rest",
   "title": "Basemaps WMTS (NZTM2000Quad)"
+},
+{
+  "rel": "related",
+  "href": "https://basemaps.linz.govt.nz/v1/link/wellington-2021-0.075m",
+  "type": "text/html",
+  "title": "View in LINZ Basemaps"
 }
 ```
 
-- **XYZ** (Web Mercator) is suited to web mapping libraries such as Leaflet or OpenLayers.
-- **WMTS** is available in both NZTM2000Quad and WebMercatorQuad and is suited to GIS applications such as QGIS or ArcGIS Pro.
+The Basemaps layer name is the collection's `linz:slug` with underscores replaced by hyphens, e.g. `wellington_2021_0.075m` → `wellington-2021-0.075m`.
 
-> **_Note:_** Near-infrared Collections, and a small number of datasets that are not published on LINZ Basemaps, do not have these links.
+Not every collection has these links: near-infrared collections aren't in Basemaps, and a few rgb collections are still being added.
 
 ## STAC Browser
 
