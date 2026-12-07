@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/otago-2023-2024-0.2m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-2023-2024-0.2m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-2023-2024-0.2m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "otago-2023-2024-0.2m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-2023-2024-0.2m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "otago-2023-2024-0.2m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "rel": "item",
       "href": "./CC16_5000_0704.json",
       "type": "application/geo+json",
@@ -2945,34 +2973,6 @@
       "href": "./CF16_5000_0206.json",
       "type": "application/geo+json",
       "file:checksum": "12201d5c895c540f0edf27a43c90217ecf1531a598b2c74dd49edc7ed7d52fe3a76e"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-2023-2024-0.2m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-2023-2024-0.2m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "otago-2023-2024-0.2m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/otago-2023-2024-0.2m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "otago-2023-2024-0.2m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
-    },
-    {
-      "rel": "related",
-      "href": "https://basemaps.linz.govt.nz/v1/link/otago-2023-2024-0.2m",
-      "type": "text/html",
-      "title": "View in LINZ Basemaps"
     }
   ],
   "providers": [
@@ -2985,7 +2985,7 @@
   "linz:region": "otago",
   "linz:security_classification": "unclassified",
   "created": "2024-08-01T03:34:57Z",
-  "updated": "2026-12-07T01:01:50Z",
+  "updated": "2026-12-07T23:49:06Z",
   "linz:slug": "otago_2023-2024_0.2m",
   "extent": {
     "spatial": { "bbox": [[169.7266139, -46.0669944, 170.7781554, -45.2232546]] },

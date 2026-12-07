@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/mackenzie-2023-0.075m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/mackenzie-2023-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/mackenzie-2023-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "mackenzie-2023-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/mackenzie-2023-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "mackenzie-2023-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./BY16_500_077100.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -8723,34 +8751,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12208f1f50a33978550908932b86ad27c44534d69698a6ad39ac20cab741a407c414"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/mackenzie-2023-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/mackenzie-2023-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "mackenzie-2023-0.075m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/mackenzie-2023-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "mackenzie-2023-0.075m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
-    },
-    {
-      "rel": "related",
-      "href": "https://basemaps.linz.govt.nz/v1/link/mackenzie-2023-0.075m",
-      "type": "text/html",
-      "title": "View in LINZ Basemaps"
     }
   ],
   "providers": [
@@ -8764,7 +8764,7 @@
     "temporal": { "interval": [["2023-01-18T11:00:00Z", "2023-03-22T11:00:00Z"]] }
   },
   "created": "2023-11-14T22:35:19Z",
-  "updated": "2026-12-07T01:01:14Z",
+  "updated": "2026-12-07T23:48:27Z",
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"

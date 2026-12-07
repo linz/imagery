@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/canterbury-sn50584c-2007-0.3m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/canterbury-sn50584c-2007-0.3m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/canterbury-sn50584c-2007-0.3m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "canterbury-sn50584c-2007-0.3m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/canterbury-sn50584c-2007-0.3m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "canterbury-sn50584c-2007-0.3m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./BZ18_10000_0505.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -377,34 +405,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12201a68cc76caa2482bcdd53fa14b50768b2a5ed18b024128a718b029fb8b2a5482"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/canterbury-sn50584c-2007-0.3m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/canterbury-sn50584c-2007-0.3m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "canterbury-sn50584c-2007-0.3m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/canterbury-sn50584c-2007-0.3m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "canterbury-sn50584c-2007-0.3m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
-    },
-    {
-      "rel": "related",
-      "href": "https://basemaps.linz.govt.nz/v1/link/canterbury-sn50584c-2007-0.3m",
-      "type": "text/html",
-      "title": "View in LINZ Basemaps"
     }
   ],
   "providers": [
@@ -419,7 +419,7 @@
   "linz:slug": "canterbury_sn50584c_2007_0.3m",
   "gsd": 0.3,
   "created": "2026-04-21T04:11:35Z",
-  "updated": "2026-12-07T01:01:08Z",
+  "updated": "2026-12-07T23:48:21Z",
   "linz:historic_survey_number": "SN50584c",
   "extent": {
     "spatial": { "bbox": [[170.6589494, -44.9835464, 171.2839601, -44.3326601]] },

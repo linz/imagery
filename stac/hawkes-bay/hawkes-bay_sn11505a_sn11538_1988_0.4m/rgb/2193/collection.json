@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/hawkes-bay-sn11505a-sn11538-1988-0.4m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-sn11505a-sn11538-1988-0.4m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-sn11505a-sn11538-1988-0.4m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hawkes-bay-sn11505a-sn11538-1988-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-sn11505a-sn11538-1988-0.4m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hawkes-bay-sn11505a-sn11538-1988-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./BG39_10000_0405.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -731,34 +759,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220f2fc9b1f7dcd9fb628b9da2b1ddd3f266963ca87ee48a4673efceb2a686ca89a"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-sn11505a-sn11538-1988-0.4m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-sn11505a-sn11538-1988-0.4m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "hawkes-bay-sn11505a-sn11538-1988-0.4m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/hawkes-bay-sn11505a-sn11538-1988-0.4m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "hawkes-bay-sn11505a-sn11538-1988-0.4m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
-    },
-    {
-      "rel": "related",
-      "href": "https://basemaps.linz.govt.nz/v1/link/hawkes-bay-sn11505a-sn11538-1988-0.4m",
-      "type": "text/html",
-      "title": "View in LINZ Basemaps"
     }
   ],
   "providers": [
@@ -774,7 +774,7 @@
   "linz:slug": "hawkes-bay_sn11505a_sn11538_1988_0.4m",
   "gsd": 0.4,
   "created": "2026-06-15T02:17:48Z",
-  "updated": "2026-12-07T01:01:25Z",
+  "updated": "2026-12-07T23:48:39Z",
   "linz:historic_survey_number": "SN11505A_SN11538",
   "extent": {
     "spatial": { "bbox": [[176.5902254, -39.4905932, 177.406858, -38.4966445]] },

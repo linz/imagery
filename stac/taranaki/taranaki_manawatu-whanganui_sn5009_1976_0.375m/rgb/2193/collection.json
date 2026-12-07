@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/taranaki-manawatu-whanganui-sn5009-1976-0.375m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-manawatu-whanganui-sn5009-1976-0.375m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-manawatu-whanganui-sn5009-1976-0.375m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "taranaki-manawatu-whanganui-sn5009-1976-0.375m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-manawatu-whanganui-sn5009-1976-0.375m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "taranaki-manawatu-whanganui-sn5009-1976-0.375m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./BJ30_10000_0505.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -383,34 +411,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220824112acefd3dc2002dffe9cda398cbf169651f8ed919f3ff363bd3f6f3ad169"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-manawatu-whanganui-sn5009-1976-0.375m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-manawatu-whanganui-sn5009-1976-0.375m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "taranaki-manawatu-whanganui-sn5009-1976-0.375m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/taranaki-manawatu-whanganui-sn5009-1976-0.375m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "taranaki-manawatu-whanganui-sn5009-1976-0.375m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
-    },
-    {
-      "rel": "related",
-      "href": "https://basemaps.linz.govt.nz/v1/link/taranaki-manawatu-whanganui-sn5009-1976-0.375m",
-      "type": "text/html",
-      "title": "View in LINZ Basemaps"
     }
   ],
   "providers": [
@@ -425,7 +425,7 @@
   "linz:slug": "taranaki_manawatu-whanganui_sn5009_1976_0.375m",
   "gsd": 0.375,
   "created": "2026-10-07T01:13:28Z",
-  "updated": "2026-12-07T01:02:01Z",
+  "updated": "2026-12-07T23:49:17Z",
   "linz:historic_survey_number": "SN5009",
   "extent": {
     "spatial": { "bbox": [[174.4789201, -39.8016626, 175.2122447, -39.4669564]] },
