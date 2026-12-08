@@ -92,7 +92,7 @@ For example, the links in [`wellington_2021_0.075m`](../stac/wellington/wellingt
 
 The Basemaps layer name is the collection's `linz:slug` with underscores replaced by hyphens, e.g. `wellington_2021_0.075m` → `wellington-2021-0.075m`.
 
-Not every collection has these links: near-infrared collections aren't in Basemaps, and a few rgb collections are still being added.
+Not every collection has these links: near-infrared collections aren't in Basemaps.
 
 ## STAC Browser
 
