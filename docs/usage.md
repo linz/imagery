@@ -52,14 +52,20 @@ Imagery collections that are available in [LINZ Basemaps](https://basemaps.linz.
 
 | Link                            | `rel`     | Use it to                                                    |
 | ------------------------------- | --------- | ------------------------------------------------------------ |
+| View in LINZ Basemaps           | `related` | Open the dataset in the LINZ Basemaps viewer in your browser |
 | Basemaps XYZ (WebMercatorQuad)  | `xyz`     | Add the imagery as an XYZ tile layer (web maps, QGIS)        |
 | Basemaps WMTS (WebMercatorQuad) | `wmts`    | Add the imagery as a WMTS layer in Web Mercator (EPSG:3857)  |
 | Basemaps WMTS (NZTM2000Quad)    | `wmts`    | Add the imagery as a WMTS layer in NZTM2000 (EPSG:2193)      |
-| View in LINZ Basemaps           | `related` | Open the dataset in the LINZ Basemaps viewer in your browser |
 
 For example, the links in [`wellington_2021_0.075m`](../stac/wellington/wellington_2021_0.075m/rgb/2193/collection.json):
 
 ```json
+{
+  "rel": "related",
+  "href": "https://basemaps.linz.govt.nz/v1/link/wellington-2021-0.075m",
+  "type": "text/html",
+  "title": "View in LINZ Basemaps"
+},
 {
   "rel": "xyz",
   "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2021-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=...",
@@ -81,12 +87,6 @@ For example, the links in [`wellington_2021_0.075m`](../stac/wellington/wellingt
   "wmts:layer": "wellington-2021-0.075m",
   "wmts:encoding": "rest",
   "title": "Basemaps WMTS (NZTM2000Quad)"
-},
-{
-  "rel": "related",
-  "href": "https://basemaps.linz.govt.nz/v1/link/wellington-2021-0.075m",
-  "type": "text/html",
-  "title": "View in LINZ Basemaps"
 }
 ```
 
