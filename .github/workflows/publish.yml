@@ -8,10 +8,11 @@ on:
 
 jobs:
   publish:
-    uses: linz/topo-workflows/.github/workflows/publish.yml@2032f072587efb8159f63385ac6ea35a05551926
+    uses: linz/topo-workflows/.github/workflows/publish.yml@78433449a2704a63327ed8c9c00e04810e7c57b4
     with:
       user_group: land
       odr_bucket: s3://nz-imagery/
+      basemaps_import: true
     secrets: inherit
 
   ci-ok:
