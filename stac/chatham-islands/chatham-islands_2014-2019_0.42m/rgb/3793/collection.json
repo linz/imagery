@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/chatham-islands-2014-2019-0.42m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/chatham-islands-2014-2019-0.42m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/chatham-islands-2014-2019-0.42m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "chatham-islands-2014-2019-0.42m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/chatham-islands-2014-2019-0.42m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "chatham-islands-2014-2019-0.42m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./CI01_5000_0107.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -1254,7 +1282,7 @@
   "linz:slug": "chatham-islands_2014-2019_0.42m",
   "gsd": 0.42,
   "created": "2026-11-17T03:54:19Z",
-  "updated": "2026-11-17T03:54:19Z",
+  "updated": "2026-12-08T23:32:42Z",
   "extent": {
     "spatial": { "bbox": [[-176.9031126, -44.4584879, -176.1234675, -43.5510754]] },
     "temporal": { "interval": [["2013-12-31T11:00:00Z", "2019-03-25T11:00:00Z"]] }
@@ -1270,5 +1298,8 @@
       "file:size": 4076
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }
