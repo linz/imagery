@@ -3599,6 +3599,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12200a136eb0f623b95d2d87ed4f1f572bdf1da1cfd77cc75696758083e9984adda5"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/grey-2025-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/grey-2025-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "grey-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/grey-2025-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "grey-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -3612,7 +3634,7 @@
   "linz:security_classification": "unclassified",
   "linz:slug": "grey_2025_0.075m",
   "created": "2025-07-10T05:13:12Z",
-  "updated": "2026-03-19T01:37:31Z",
+  "updated": "2026-12-03T21:03:54Z",
   "linz:geographic_description": "Grey",
   "extent": {
     "spatial": { "bbox": [[171.1109675, -42.640829, 171.748646, -42.3660448]] },
@@ -3629,6 +3651,9 @@
       "file:size": 4430
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.075
 }

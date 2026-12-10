@@ -209,6 +209,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220b15702c031d49df599a0c0809e9a152d93ad6c74f6fddb7e147a9eb71a3eb711"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/auckland-sn189-1942-0.32m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/auckland-sn189-1942-0.32m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "auckland-sn189-1942-0.32m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/auckland-sn189-1942-0.32m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "auckland-sn189-1942-0.32m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -223,7 +245,7 @@
   "linz:slug": "auckland_sn189_1942_0.32m",
   "gsd": 0.32,
   "created": "2025-06-03T01:47:55Z",
-  "updated": "2026-05-18T00:21:30Z",
+  "updated": "2026-12-03T21:01:56Z",
   "linz:historic_survey_number": "SN189",
   "extent": {
     "spatial": { "bbox": [[175.2677418, -36.2838676, 175.5118034, -36.150908]] },
@@ -240,5 +262,8 @@
       "file:size": 13480
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

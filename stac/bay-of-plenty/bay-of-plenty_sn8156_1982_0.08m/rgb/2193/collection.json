@@ -2825,6 +2825,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220a10ba79b4372eecf2b7096434fde80a6b3ee9ae526fca54a049fd3854e13f9f8"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn8156-1982-0.08m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn8156-1982-0.08m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "bay-of-plenty-sn8156-1982-0.08m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn8156-1982-0.08m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "bay-of-plenty-sn8156-1982-0.08m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -2839,7 +2861,7 @@
   "linz:slug": "bay-of-plenty_sn8156_1982_0.08m",
   "gsd": 0.08,
   "created": "2025-12-01T01:46:27Z",
-  "updated": "2026-05-18T00:21:40Z",
+  "updated": "2026-12-03T21:02:12Z",
   "linz:historic_survey_number": "SN8156",
   "extent": {
     "spatial": { "bbox": [[176.2111966, -38.0915567, 176.785632, -37.6710788]] },
@@ -2856,5 +2878,8 @@
       "file:size": 34067
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

@@ -317,6 +317,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220941f6b724c6eaca73c9d1097d5e16b9b35382dd18f1a9a78f1a2c7de90d522cd"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hauraki-2025-0.125m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hauraki-2025-0.125m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hauraki-2025-0.125m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hauraki-2025-0.125m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hauraki-2025-0.125m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -331,7 +353,7 @@
   "linz:slug": "hauraki_2025_0.125m",
   "gsd": 0.125,
   "created": "2026-06-08T02:38:37Z",
-  "updated": "2026-06-08T02:38:37Z",
+  "updated": "2026-12-03T21:03:36Z",
   "linz:geographic_description": "Hauraki",
   "extent": {
     "spatial": { "bbox": [[175.2655944, -37.4447579, 175.9246947, -36.9983112]] },
@@ -348,5 +370,8 @@
       "file:size": 3458
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

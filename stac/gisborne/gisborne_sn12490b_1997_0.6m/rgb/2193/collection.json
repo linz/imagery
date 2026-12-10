@@ -473,6 +473,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "122009632befc837657916df38b380316e816fdf5839545cb15c14c18c50c6922bde"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn12490b-1997-0.6m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn12490b-1997-0.6m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "gisborne-sn12490b-1997-0.6m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn12490b-1997-0.6m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "gisborne-sn12490b-1997-0.6m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -487,7 +509,7 @@
   "linz:slug": "gisborne_sn12490b_1997_0.6m",
   "gsd": 0.6,
   "created": "2025-12-18T00:40:41Z",
-  "updated": "2026-01-15T19:20:08Z",
+  "updated": "2026-12-03T21:02:38Z",
   "linz:historic_survey_number": "SN12490B",
   "extent": {
     "spatial": { "bbox": [[177.3517861, -38.626038, 177.9607429, -38.0245226]] },
@@ -504,5 +526,8 @@
       "file:size": 44454
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

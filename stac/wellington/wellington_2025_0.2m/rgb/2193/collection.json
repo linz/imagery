@@ -6455,6 +6455,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220329fd2c7495fd15b87aa210cb085c13c64f2ba525c138b939dfce43eafbb0101"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2025-0.2m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2025-0.2m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "wellington-2025-0.2m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/wellington-2025-0.2m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "wellington-2025-0.2m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -6468,7 +6490,7 @@
   "linz:security_classification": "unclassified",
   "linz:slug": "wellington_2025_0.2m",
   "created": "2025-08-12T03:39:38Z",
-  "updated": "2026-05-20T23:27:11Z",
+  "updated": "2026-12-03T21:03:52Z",
   "extent": {
     "spatial": { "bbox": [[174.6035556, -41.6383317, 176.3536955, -40.6407393]] },
     "temporal": { "interval": [["2025-01-22T11:00:00Z", "2026-01-04T11:00:00Z"]] }
@@ -6484,6 +6506,9 @@
       "file:size": 4874
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.2
 }

@@ -5423,6 +5423,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12203ced06307f6a65c2fe2b0329d5954e68f674501c3ca20062eccdbe9f508ed685"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/tauranga-2025-0.1m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/tauranga-2025-0.1m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "tauranga-2025-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/tauranga-2025-0.1m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "tauranga-2025-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -5436,7 +5458,7 @@
   "linz:security_classification": "unclassified",
   "linz:slug": "tauranga_2025_0.1m",
   "created": "2025-05-22T23:03:51Z",
-  "updated": "2026-07-31T03:39:57Z",
+  "updated": "2026-12-03T21:02:16Z",
   "linz:geographic_description": "Tauranga",
   "extent": {
     "spatial": { "bbox": [[176.0145482, -37.8388559, 176.4273057, -37.6205734]] },
@@ -5453,6 +5475,9 @@
       "file:size": 3936
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.1
 }

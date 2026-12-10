@@ -173,6 +173,28 @@
       "href": "./BH41_2000_2011.json",
       "type": "application/json",
       "file:checksum": "1220a7d6443897d6b01034b5a32e342e518c7c904eabcd245c3efce22d8354bef996"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/wairoa-flood-2024-0.1m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/wairoa-flood-2024-0.1m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "wairoa-flood-2024-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/wairoa-flood-2024-0.1m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "wairoa-flood-2024-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -185,7 +207,7 @@
   "linz:region": "hawkes-bay",
   "linz:security_classification": "unclassified",
   "created": "2024-07-11T04:40:33Z",
-  "updated": "2026-07-31T03:39:57Z",
+  "updated": "2026-12-03T21:02:46Z",
   "linz:event_name": "Wairoa Flood",
   "linz:geographic_description": "Wairoa",
   "linz:slug": "wairoa-flood_2024_0.1m",
@@ -203,6 +225,9 @@
       "file:size": 1762
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.1
 }

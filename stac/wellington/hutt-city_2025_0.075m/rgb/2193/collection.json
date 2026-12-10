@@ -7667,6 +7667,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220bc3e0bc7f77c3125346d5429b6172f9d4003616be1c8a49bd50af913998dcaa1"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hutt-city-2025-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hutt-city-2025-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hutt-city-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hutt-city-2025-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hutt-city-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -7680,7 +7702,7 @@
   "linz:security_classification": "unclassified",
   "linz:slug": "hutt-city_2025_0.075m",
   "created": "2025-07-21T02:46:13Z",
-  "updated": "2026-05-21T23:28:57Z",
+  "updated": "2026-12-03T21:03:48Z",
   "linz:geographic_description": "Hutt City",
   "extent": {
     "spatial": { "bbox": [[174.8468393, -41.3193504, 175.0026514, -41.1429728]] },
@@ -7697,6 +7719,9 @@
       "file:size": 6807
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.075
 }

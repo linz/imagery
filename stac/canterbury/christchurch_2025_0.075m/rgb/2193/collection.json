@@ -49103,6 +49103,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220e4a97cfceb8bdc0778bdfcc0dc1ddefed76ad1ceb93b7b65e5dd35e874b6d777"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/christchurch-2025-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/christchurch-2025-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "christchurch-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/christchurch-2025-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "christchurch-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -49116,7 +49138,7 @@
   "linz:security_classification": "unclassified",
   "linz:slug": "christchurch_2025_0.075m",
   "created": "2025-09-24T02:13:25Z",
-  "updated": "2026-06-25T02:00:00Z",
+  "updated": "2026-12-03T21:02:30Z",
   "linz:geographic_description": "Christchurch",
   "extent": {
     "spatial": { "bbox": [[172.3769515, -43.6822319, 172.8424045, -43.3712458]] },
@@ -49133,6 +49155,9 @@
       "file:size": 6310
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.075
 }

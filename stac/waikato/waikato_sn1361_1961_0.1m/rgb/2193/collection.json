@@ -179,6 +179,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12204aa2fbc6eb7e0b2d677b01244692672e363cd5a1ea8145c5656908e217850300"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-sn1361-1961-0.1m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-sn1361-1961-0.1m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waikato-sn1361-1961-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/waikato-sn1361-1961-0.1m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "waikato-sn1361-1961-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -193,7 +215,7 @@
   "linz:slug": "waikato_sn1361_1961_0.1m",
   "gsd": 0.1,
   "created": "2026-06-28T22:47:50Z",
-  "updated": "2026-06-28T22:47:50Z",
+  "updated": "2026-12-03T21:03:42Z",
   "linz:historic_survey_number": "SN1361",
   "extent": {
     "spatial": { "bbox": [[175.1783104, -37.8444463, 175.3729127, -37.7110754]] },
@@ -210,5 +232,8 @@
       "file:size": 13850
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

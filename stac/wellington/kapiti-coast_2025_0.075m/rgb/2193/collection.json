@@ -4361,6 +4361,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12208e779a4309deffb470d501f3d5a052204acdd820eac1426d2c76c4d2bd9191ec"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/kapiti-coast-2025-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/kapiti-coast-2025-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "kapiti-coast-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/kapiti-coast-2025-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "kapiti-coast-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -4375,7 +4397,7 @@
   "linz:slug": "kapiti-coast_2025_0.075m",
   "gsd": 0.075,
   "created": "2026-04-09T22:47:38Z",
-  "updated": "2026-05-22T00:36:30Z",
+  "updated": "2026-12-03T21:03:49Z",
   "linz:geographic_description": "Kapiti Coast",
   "extent": {
     "spatial": { "bbox": [[174.9290902, -41.0143103, 175.2180838, -40.6991303]] },
@@ -4392,5 +4414,8 @@
       "file:size": 9312
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

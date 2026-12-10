@@ -81863,6 +81863,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220b964b57bd8e435f9ccad749730aa4aa9285c4d2fd3b6c11d872f4d1382f4d0ca"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-2011-2012-0.4m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-2011-2012-0.4m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "marlborough-2011-2012-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-2011-2012-0.4m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "marlborough-2011-2012-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -81876,7 +81898,7 @@
   "linz:security_classification": "unclassified",
   "linz:slug": "marlborough_2011-2012_0.4m",
   "created": "2025-08-06T01:10:14Z",
-  "updated": "2026-07-31T03:39:57Z",
+  "updated": "2026-12-03T21:03:00Z",
   "extent": {
     "spatial": { "bbox": [[172.7973604, -41.9321233, 174.4464073, -40.6629586]] },
     "temporal": { "interval": [["2011-12-01T11:00:00Z", "2012-04-01T12:00:00Z"]] }
@@ -81892,6 +81914,9 @@
       "file:size": 12430
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.4
 }

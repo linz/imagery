@@ -6431,6 +6431,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220f6ff214cebc0e3ea153c620d09957d5b33e7c4bbac7c2f3e4ef1f74d201fad02"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/masterton-2025-0.075m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/masterton-2025-0.075m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "masterton-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/masterton-2025-0.075m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "masterton-2025-0.075m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -6444,7 +6466,7 @@
   "linz:security_classification": "unclassified",
   "linz:slug": "masterton_2025_0.075m",
   "created": "2025-07-24T03:21:56Z",
-  "updated": "2026-05-21T22:12:55Z",
+  "updated": "2026-12-03T21:03:49Z",
   "linz:geographic_description": "Masterton",
   "extent": {
     "spatial": { "bbox": [[175.5561002, -41.1066377, 176.2684264, -40.7719414]] },
@@ -6461,6 +6483,9 @@
       "file:size": 5633
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ],
   "gsd": 0.075
 }

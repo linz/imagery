@@ -263,6 +263,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12208e0eaf271ef7d2d9d349d977fda0dc9a6d35cd084f87f3178cab3044b3e12f46"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/south-waikato-2025-0.1m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/south-waikato-2025-0.1m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "south-waikato-2025-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/south-waikato-2025-0.1m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "south-waikato-2025-0.1m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -277,7 +299,7 @@
   "linz:slug": "south-waikato_2025_0.1m",
   "gsd": 0.1,
   "created": "2026-06-08T04:05:33Z",
-  "updated": "2026-08-24T02:58:29Z",
+  "updated": "2026-12-03T21:03:37Z",
   "linz:geographic_description": "South Waikato",
   "extent": {
     "spatial": { "bbox": [[175.5989011, -38.317258, 175.9372096, -37.9283816]] },
@@ -294,5 +316,8 @@
       "file:size": 2827
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }

@@ -4451,6 +4451,28 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220f775025a3b392ddd7cfd09f834602c44185a93b7e714d2cbf5682462fdc3afbb"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/manawatu-whanganui-sn11922-sn12106-sn12248-1992-1999-0.4m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/manawatu-whanganui-sn11922-sn12106-sn12248-1992-1999-0.4m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "manawatu-whanganui-sn11922-sn12106-sn12248-1992-1999-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/manawatu-whanganui-sn11922-sn12106-sn12248-1992-1999-0.4m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "manawatu-whanganui-sn11922-sn12106-sn12248-1992-1999-0.4m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -4465,7 +4487,7 @@
   "linz:slug": "manawatu-whanganui_sn11922_sn12106_sn12248_1992-1999_0.4m",
   "gsd": 0.4,
   "created": "2026-02-17T21:59:27Z",
-  "updated": "2026-08-10T02:01:21Z",
+  "updated": "2026-12-03T21:02:53Z",
   "linz:historic_survey_number": "SN11922_SN12106_SN12248",
   "extent": {
     "spatial": { "bbox": [[174.6371981, -40.8282248, 176.6551272, -38.4207895]] },
@@ -4482,5 +4504,8 @@
       "file:size": 357295
     }
   },
-  "stac_extensions": ["https://stac-extensions.github.io/file/v2.0.0/schema.json"]
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
 }
