@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/southland-otago-sn8565-1985-1987-0.8m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/southland-otago-sn8565-1985-1987-0.8m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/southland-otago-sn8565-1985-1987-0.8m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "southland-otago-sn8565-1985-1987-0.8m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/southland-otago-sn8565-1985-1987-0.8m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "southland-otago-sn8565-1985-1987-0.8m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./CC07_10000_0203.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -1835,28 +1863,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220e2cc078388d902258a5e32bad75df4c7cf32a0220ee87b5c24c691ee4ab1535b"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/southland-otago-sn8565-1985-1987-0.8m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/southland-otago-sn8565-1985-1987-0.8m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "southland-otago-sn8565-1985-1987-0.8m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/southland-otago-sn8565-1985-1987-0.8m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "southland-otago-sn8565-1985-1987-0.8m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -1878,7 +1884,7 @@
     "temporal": { "interval": [["1985-11-14T11:00:00Z", "1987-03-04T12:00:00Z"]] }
   },
   "created": "2023-09-11T02:25:24Z",
-  "updated": "2026-12-03T21:03:20Z",
+  "updated": "2026-12-07T23:49:13Z",
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"

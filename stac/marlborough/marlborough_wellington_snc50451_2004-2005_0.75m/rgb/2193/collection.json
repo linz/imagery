@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/marlborough-wellington-snc50451-2004-2005-0.75m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-wellington-snc50451-2004-2005-0.75m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-wellington-snc50451-2004-2005-0.75m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "marlborough-wellington-snc50451-2004-2005-0.75m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-wellington-snc50451-2004-2005-0.75m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "marlborough-wellington-snc50451-2004-2005-0.75m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./BN32_10000_0405.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -2435,28 +2463,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "1220ac6fee921b9fbb7b169a510d4e83f97c84cca8ce5dd6006e756de093c5d17407"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-wellington-snc50451-2004-2005-0.75m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-wellington-snc50451-2004-2005-0.75m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "marlborough-wellington-snc50451-2004-2005-0.75m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/marlborough-wellington-snc50451-2004-2005-0.75m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "marlborough-wellington-snc50451-2004-2005-0.75m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -2478,7 +2484,7 @@
     "temporal": { "interval": [["2004-12-26T11:00:00Z", "2005-02-18T11:00:00Z"]] }
   },
   "created": "2023-09-11T02:25:24Z",
-  "updated": "2026-12-03T21:03:04Z",
+  "updated": "2026-12-07T23:48:57Z",
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.0.0/schema.json",
     "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"

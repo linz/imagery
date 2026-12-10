@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/bay-of-plenty-sn1840-1966-1970-0.25m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn1840-1966-1970-0.25m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn1840-1966-1970-0.25m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "bay-of-plenty-sn1840-1966-1970-0.25m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn1840-1966-1970-0.25m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "bay-of-plenty-sn1840-1966-1970-0.25m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./BF38_10000_0405.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -83,28 +111,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "12207e635dcd9bf2dda5afda0313328d52bc18a611dcca94fbb071b734238aff7a55"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn1840-1966-1970-0.25m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn1840-1966-1970-0.25m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "bay-of-plenty-sn1840-1966-1970-0.25m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/bay-of-plenty-sn1840-1966-1970-0.25m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "bay-of-plenty-sn1840-1966-1970-0.25m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -119,7 +125,7 @@
   "linz:slug": "bay-of-plenty_sn1840_1966-1970_0.25m",
   "gsd": 0.25,
   "created": "2025-12-01T00:53:31Z",
-  "updated": "2026-12-03T21:02:10Z",
+  "updated": "2026-12-07T23:48:10Z",
   "linz:historic_survey_number": "SN1840",
   "extent": {
     "spatial": { "bbox": [[176.6546, -38.5211801, 176.9907657, -38.3809342]] },

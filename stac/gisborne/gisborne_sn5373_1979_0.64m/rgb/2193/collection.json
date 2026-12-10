@@ -13,6 +13,34 @@
     },
     { "rel": "self", "href": "./collection.json", "type": "application/json" },
     {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/gisborne-sn5373-1979-0.64m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn5373-1979-0.64m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn5373-1979-0.64m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "gisborne-sn5373-1979-0.64m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn5373-1979-0.64m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "gisborne-sn5373-1979-0.64m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
       "href": "./BE42_10000_0505.json",
       "rel": "item",
       "type": "application/geo+json",
@@ -761,28 +789,6 @@
       "rel": "item",
       "type": "application/geo+json",
       "file:checksum": "122054e9e7457dc033bca397711ab1cbc7e9f2e722957d9351a0b406d41b914e68b2"
-    },
-    {
-      "rel": "xyz",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn5373-1979-0.64m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "type": "image/webp",
-      "title": "Basemaps XYZ (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn5373-1979-0.64m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "gisborne-sn5373-1979-0.64m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (WebMercatorQuad)"
-    },
-    {
-      "rel": "wmts",
-      "type": "application/xml",
-      "href": "https://basemaps.linz.govt.nz/v1/tiles/gisborne-sn5373-1979-0.64m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
-      "wmts:layer": "gisborne-sn5373-1979-0.64m",
-      "wmts:encoding": "rest",
-      "title": "Basemaps WMTS (NZTM2000Quad)"
     }
   ],
   "providers": [
@@ -797,7 +803,7 @@
   "linz:slug": "gisborne_sn5373_1979_0.64m",
   "gsd": 0.64,
   "created": "2026-10-07T04:06:40Z",
-  "updated": "2026-12-03T21:02:39Z",
+  "updated": "2026-12-07T23:48:35Z",
   "linz:historic_survey_number": "SN5373",
   "extent": {
     "spatial": { "bbox": [[177.6833876, -38.7425232, 178.4071335, -37.9361816]] },
