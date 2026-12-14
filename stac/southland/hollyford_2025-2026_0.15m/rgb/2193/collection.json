@@ -1,0 +1,1403 @@
+{
+  "type": "Collection",
+  "stac_version": "1.0.0",
+  "id": "01M9RSFQYTGCMAXZ49R3BX9SS5",
+  "title": "Hollyford 0.15m Ancillary Aerial Photos (2025-2026) - Draft",
+  "description": "Ancillary orthophotography within the Southland region captured in the 2025-2026 flying season.",
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "rel": "root",
+      "href": "https://nz-imagery.s3.ap-southeast-2.amazonaws.com/catalog.json",
+      "type": "application/json"
+    },
+    { "rel": "self", "href": "./collection.json", "type": "application/json" },
+    {
+      "rel": "related",
+      "href": "https://basemaps.linz.govt.nz/v1/link/hollyford-2025-2026-0.15m",
+      "type": "text/html",
+      "title": "View in LINZ Basemaps"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hollyford-2025-2026-0.15m/NZTM2000Quad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hollyford-2025-2026-0.15m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (NZTM2000Quad)"
+    },
+    {
+      "rel": "xyz",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hollyford-2025-2026-0.15m/WebMercatorQuad/{z}/{x}/{y}.webp?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "type": "image/webp",
+      "title": "Basemaps XYZ (WebMercatorQuad)"
+    },
+    {
+      "rel": "wmts",
+      "type": "application/xml",
+      "href": "https://basemaps.linz.govt.nz/v1/tiles/hollyford-2025-2026-0.15m/WebMercatorQuad/WMTSCapabilities.xml?api=d01m8md2xa9fhj49e2v49pwynfm",
+      "wmts:layer": "hollyford-2025-2026-0.15m",
+      "wmts:encoding": "rest",
+      "title": "Basemaps WMTS (WebMercatorQuad)"
+    },
+    {
+      "href": "./BZ09_5000_0905.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220145ae34dfe4831361c1d24cc8a5bc6d5472639c56443edfd0ee88cae23922cae"
+    },
+    {
+      "href": "./BZ09_5000_0906.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122074cd94166b3dc3e0267d77aa14ecff3386ac7cd9a5d2ab65debbf0ef42991f22"
+    },
+    {
+      "href": "./BZ09_5000_0907.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220653b671ca0f7d8a2e940c1ead140154359816f31a6b09b2cc4c1b9cfc41b141a"
+    },
+    {
+      "href": "./BZ09_5000_0908.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b3b18a0d1cee072896e9846c6b670e6c8a8a3358ce4404d82e3be1493ca2fef6"
+    },
+    {
+      "href": "./BZ09_5000_0909.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12201d51a65d3ffaada35e03edd9e9e5d70d163a54969099396e162eebadb1588520"
+    },
+    {
+      "href": "./BZ09_5000_0910.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12203937f0946171bd5af32d8d3d5c72af9fad6ee40e32e08bee717c90a61ad2af69"
+    },
+    {
+      "href": "./BZ09_5000_1003.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122015235978971d68a74032112f68956afacbfa6bb9eff1ab07b50462035bded8a0"
+    },
+    {
+      "href": "./BZ09_5000_1004.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206a7d3a40452bf0fefe891a30de5fe90d0114ad8eaac1953492056a88ae9bb7d3"
+    },
+    {
+      "href": "./BZ09_5000_1005.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220cf3d731b4e5d39806897cb1dc703b585841c268c55527199b50b9c8de70ff0ef"
+    },
+    {
+      "href": "./BZ09_5000_1006.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f2f8fcfe9282fd4acf2b91a461c968217da74be5524bb95adac730055a555694"
+    },
+    {
+      "href": "./BZ09_5000_1007.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122064d4e0cba5ccfa267549aecd86b706b2c12662b55dd638d4849a3d9285ccbeb5"
+    },
+    {
+      "href": "./BZ09_5000_1008.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220ccea475d0e424f133b1168c9413839d35dfeb07afe1cc9b51da01344801ab8b2"
+    },
+    {
+      "href": "./BZ09_5000_1009.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220448da0439730c9e4afc77fa2922b86ae55b3bef1ef8c1a2a7f8b4a126d86b126"
+    },
+    {
+      "href": "./BZ09_5000_1010.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220bc3b03283ccc15a9672f5a28e6c62a2846a1c10fa309d1bf29dd357b325609dc"
+    },
+    {
+      "href": "./BZ10_5000_0901.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200b8f2d0e466d646ab901a5d43913c0ac0609aebf7c3270594bbd2f9a7cb86f70"
+    },
+    {
+      "href": "./BZ10_5000_1001.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220344e2a0f9252d128a0ec875eb73cbb827614005d72100f1f042fb0a1348f2468"
+    },
+    {
+      "href": "./CA08_5000_0109.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220d77f59637745116300d3351a87c15fa3ec01c17dd232599f3598e2a4e0b75ba3"
+    },
+    {
+      "href": "./CA08_5000_0110.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220182672fe8a983dcc47a16ae86d6d92cc0d73098765d16f15157918ee5c233c87"
+    },
+    {
+      "href": "./CA08_5000_0209.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122025e201d7a396142524b356eb856e66de5f317a33b277af898f37bd8251161774"
+    },
+    {
+      "href": "./CA08_5000_0210.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122012dae9ab4780f140afcdbe049df6eb93e06756e18ea989e00281b669a0e61632"
+    },
+    {
+      "href": "./CA08_5000_0307.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220aa8ff97c278588ed164e942b127d64f18965c32d8b05e4502993f61fb8b08ff1"
+    },
+    {
+      "href": "./CA08_5000_0308.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12207ac5a9aa32618dfe14c7ae7855795cb956bc38fc0390e8fcd6adf356cadbca88"
+    },
+    {
+      "href": "./CA08_5000_0309.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122003d8c5aa860f51a9411dcc9cd364488358faba3973c4af8f9a60bb9c33107295"
+    },
+    {
+      "href": "./CA08_5000_0310.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12208f0101ced48091b71742b4c8409e0cf2c8134c21fed0214d544cfb62d80f5f25"
+    },
+    {
+      "href": "./CA08_5000_0406.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12205a12103d13faedb070310107ff28928f4248a4e105a5201424e67e850c92c141"
+    },
+    {
+      "href": "./CA08_5000_0407.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a213603381ba65dd58a08ba79302fca8ebce8cd3953e96c357f4415b7e654de9"
+    },
+    {
+      "href": "./CA08_5000_0408.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122065d99634bc4fb36ef0c3e46808cf329d4d6dd0b344792f4c99f2424fc40202f2"
+    },
+    {
+      "href": "./CA08_5000_0409.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12203eb6c9a7646b4d44cc21216f55f22f3ea335388a7b5943e59f3607ecf117c9bf"
+    },
+    {
+      "href": "./CA08_5000_0410.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e99b0fc651b292df9bc106c3006095f0a12944cf3b4b77d02fadbb34895c18d8"
+    },
+    {
+      "href": "./CA08_5000_0505.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220fb9f088aaed3bbaeba11ef85084718764c1e634d96175cee7a9ca1e38d0d9bab"
+    },
+    {
+      "href": "./CA08_5000_0506.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122090fb551e23d2d0ae1464b8166d1493e2e88a9138892aeed78c3dd7480c16b3cd"
+    },
+    {
+      "href": "./CA08_5000_0507.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12202a4f8f27df028c8c169ac7ac621456b2fd639c0aa7b5de32950750b5715036d6"
+    },
+    {
+      "href": "./CA08_5000_0508.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12204fe1859cde3482c1df8cb3afaaea7c10bb7bab988b98fa56f88d7f3b98048f51"
+    },
+    {
+      "href": "./CA08_5000_0509.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220171abf6270590e4f07873615912d91dd23de484f74191efbfde13593d3e47e6f"
+    },
+    {
+      "href": "./CA08_5000_0510.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122046bd14525c269b0475619451abb41351c4edf15170ac4c49b3345bd15cd0720a"
+    },
+    {
+      "href": "./CA08_5000_0604.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200ba37656b916533e1e66be3b42f2cb39c91dfc1ecc1e9c68ec0656bc9296e058"
+    },
+    {
+      "href": "./CA08_5000_0605.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220fda7017f4e857a90903b84c2ede2fd7fbcdc3a948b0c037b1c7f5f2b192c13e8"
+    },
+    {
+      "href": "./CA08_5000_0606.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f12f503b38993611c5f51e67d9edebbc38003ec703959a930a80327eb24e90c7"
+    },
+    {
+      "href": "./CA08_5000_0607.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220514d83fc67242a04f9e2582c5112b8b224c4a3a9c26d8bf4f1b7c9ad6ec898ab"
+    },
+    {
+      "href": "./CA08_5000_0608.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122008da1daf86ea54c45e7318c1493276ba0325fe5ec9f78b5fc5f1b13caa2444cc"
+    },
+    {
+      "href": "./CA08_5000_0609.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122048ec60d21e755eb5253785e5b230175e6a88abd4d1c63239a8819a680604e825"
+    },
+    {
+      "href": "./CA08_5000_0610.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12209443482c8bf41698f63624fb91f237c2e56e5c1786c1ff78cfe82af1e8523537"
+    },
+    {
+      "href": "./CA08_5000_0704.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200b8f72f2add9b252c29bf0808e5aaa1e92fd2aae906d0552376bb692748cf223"
+    },
+    {
+      "href": "./CA08_5000_0705.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220ffb27d4f3ddc8fc722a808af6e403e7d7b2edecf9111986f5d55d3c9fe318643"
+    },
+    {
+      "href": "./CA08_5000_0706.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f14d7fa769fdc7a2ce94fe8a6bfe761320904164ef9674c5a4c69e4de2bdfbe1"
+    },
+    {
+      "href": "./CA08_5000_0707.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220525453ef00f7ee19a90c9e3c943d6fb134eb1bb6e41f695f3e8fa9f07fac4b7a"
+    },
+    {
+      "href": "./CA08_5000_0708.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12205ee16fb430e8ae50068078803b9a38c11cfdafbafe8e7497431e729fd2872a8a"
+    },
+    {
+      "href": "./CA08_5000_0709.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122091a20539c79cd2f658a05b0c929c67419c1954c3b1658b73c1ca1cae1b9c64fd"
+    },
+    {
+      "href": "./CA08_5000_0710.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220de83c445af1fe54beb0b36f58fa44a6a8eb3038b3d9456fc938c0914946f157a"
+    },
+    {
+      "href": "./CA08_5000_0804.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220edc8928fedd114e911401518a78e1d5ecc93349a13cd4711100b6ba312dfb826"
+    },
+    {
+      "href": "./CA08_5000_0805.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200468678431616aab649415b9f60ff7ddb23d95b43596f4eb91c93fb9fc098f43"
+    },
+    {
+      "href": "./CA08_5000_0806.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122003079b8f7463f5ffe07edd4fe574c0a15a03a0cc6abeecf125db9d1a50730174"
+    },
+    {
+      "href": "./CA08_5000_0807.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a0734aed817976f821abd4647d8430c532d2f0784007a279d77112e5778ad0c4"
+    },
+    {
+      "href": "./CA08_5000_0808.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a28c58f3c135eceac3a13f51371a68adb7a0bacf98370f684d7b46acdcb56925"
+    },
+    {
+      "href": "./CA08_5000_0809.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a0501332031007bfb56b507b9f690b601358f29d2d80065bb437923137691776"
+    },
+    {
+      "href": "./CA08_5000_0810.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200c363c02bb032c52355b9f2a82722d7b865f20b92bb0e5bb7f25c9b93a8f160a"
+    },
+    {
+      "href": "./CA08_5000_0902.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200f5785857c7744e94948cdf55a604c35e53924126e7836a8dd27a4f8a76faee2"
+    },
+    {
+      "href": "./CA08_5000_0903.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122056a5b10cb74dda51bc93e9459e9b80aa87bb56871a45376cb827115517e8f263"
+    },
+    {
+      "href": "./CA08_5000_0904.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220bed2fe7bcfe2a2dc3dd851b3db3ec24ee22f0fd8d9b101dedb89614dba3aa283"
+    },
+    {
+      "href": "./CA08_5000_0905.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12204ceb56eb37fd052cc1cddd2d23df34f433696736ba64d5aaf42430211695f3fa"
+    },
+    {
+      "href": "./CA08_5000_0906.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12202d11e014a9b808cb83a800664c58a363945704296d23deef9ba2a9570e4d41e5"
+    },
+    {
+      "href": "./CA08_5000_0907.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122064b9cb2b98a0ff769dfca58e1e4e752180e9b6cdd40f82bc426f56e6f4003313"
+    },
+    {
+      "href": "./CA08_5000_0908.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220ea839c313cf6498c871cfef9257c394b60589d7ca124d348718972f86b5ad8af"
+    },
+    {
+      "href": "./CA08_5000_0909.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220656b35701d97ffdb5cb8b8ea6e739931f13a80ffced6d439057e41c5d6d1a982"
+    },
+    {
+      "href": "./CA08_5000_0910.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220167a43f42a48f76fd33a83857da5b58c7fa6e217beeeee376fde7c8e19e02736"
+    },
+    {
+      "href": "./CA08_5000_1002.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206327b819ab3693e7d70f76d59c7109afd8264bdcad45e1431c002f88465c1676"
+    },
+    {
+      "href": "./CA08_5000_1003.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220bc0a652ceaf5fda3e40a0356927cdc9f3c0f6f0c653bf1243a603d613c8f3a41"
+    },
+    {
+      "href": "./CA08_5000_1004.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122060a5e2c0a0255e9c4a055726f4b414a7e344dee6248b08369e320c102dcc8318"
+    },
+    {
+      "href": "./CA08_5000_1005.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a871b9fc6fa5f7987677fb4481fe533f97a098d1810f335a38d3038d25ce6a60"
+    },
+    {
+      "href": "./CA08_5000_1006.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e03e0754b1c4fd37a6d613c23bf68e45632f974cb71ebfaf6233c788c0f0374a"
+    },
+    {
+      "href": "./CA08_5000_1007.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220103677b85cc911286a8d0a0b4b4f6173399751f509ed2242ff849ac1c8900ac4"
+    },
+    {
+      "href": "./CA08_5000_1008.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12207025bdfe73de132ca5e458a8e3c04866206af89f0e72d01fe1d69d427002662c"
+    },
+    {
+      "href": "./CA08_5000_1009.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12204537a6a461b4ac2207c50f8e89d8a1c08acc8d9acaf345e4232517cac396c417"
+    },
+    {
+      "href": "./CA08_5000_1010.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220778fe96c8d13d63cb3c85493a7fd72806cb7d4b655212b340b92e953f9f9dbf0"
+    },
+    {
+      "href": "./CA09_5000_0101.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206ce628901f908d11402bb593ec714b1b1f75f0b3532f8a8b5537a05c2872bf72"
+    },
+    {
+      "href": "./CA09_5000_0102.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12203589291f9033332469e811536170e50df1245f7c3c2aa3fd8bf5d721d8e76636"
+    },
+    {
+      "href": "./CA09_5000_0103.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12204de1c94583fd4823adbbcfb2796871bd1daeffd5e61bf214fdb47df8f4cb0578"
+    },
+    {
+      "href": "./CA09_5000_0104.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f0ba5fb5338b3bd3301beecd54182bcb231a4e3851c1f99184094eae145bbba6"
+    },
+    {
+      "href": "./CA09_5000_0105.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12207a8391446cbd101773b42fd54eda4ab016e55ddd92e94f7e233d03c8ac42b3fa"
+    },
+    {
+      "href": "./CA09_5000_0106.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b474dbc3dee708a7652a95925293403077aa121ad0a7537410a28e52319acfb6"
+    },
+    {
+      "href": "./CA09_5000_0107.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220c912172e6b3e58029d5dccb6ca2241460cc233bee449b2ea55b4b219bee21199"
+    },
+    {
+      "href": "./CA09_5000_0108.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12204ae9ceaf652be9db73428cba2db163b0694a39203f0c85e788fa4621f172605f"
+    },
+    {
+      "href": "./CA09_5000_0109.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220acc71278c259861e392ce55d0bf10465044ead632cf8a7cb8d31817bbb8e919c"
+    },
+    {
+      "href": "./CA09_5000_0110.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122025976fff4d3b56bab919d63d4a5131497e55c2aabd2db7f491683444959786dd"
+    },
+    {
+      "href": "./CA09_5000_0201.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b547192891634537d738bc7924f997c5e2e633065b0be61fa73be575ee3f242d"
+    },
+    {
+      "href": "./CA09_5000_0202.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12202a51628f760593eda6e6f1841795fec3c1c6f49c9dd9ba794ef90dc356da6e99"
+    },
+    {
+      "href": "./CA09_5000_0203.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122089b39619d990da4f48e793d0fe9b2737990726ec51542ff2f75e837f9ad67018"
+    },
+    {
+      "href": "./CA09_5000_0204.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220cec52b6553f20bf59afbe479748f9278b182a34de34acf7d8615e88594d5e539"
+    },
+    {
+      "href": "./CA09_5000_0205.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220181cd0090d36dafd17c47662e4bd1d8519e10c9649215a864bd689565eb59563"
+    },
+    {
+      "href": "./CA09_5000_0206.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220083a3f8ee5932d054fefcbcc44420124bf3a944ae8da2dd8b0e4087905b116e5"
+    },
+    {
+      "href": "./CA09_5000_0207.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a541ea4fdb2dfb138d0bd02dd5dbe060c722375ded85fe9a6f34aace8514f01a"
+    },
+    {
+      "href": "./CA09_5000_0208.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200ee90ee54cbb5762e93d3b657df37c7112dea8be804d1e826873361a0fdf4d90"
+    },
+    {
+      "href": "./CA09_5000_0209.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e3f4bc38beac230e4a55592f121e8435f74c8656a1ba6bc1a3b0e0f33c43e0b8"
+    },
+    {
+      "href": "./CA09_5000_0210.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220694316e9a9a4db1161de7d36f96743984fd82882e54ac9ab5fd0500fafcc9c84"
+    },
+    {
+      "href": "./CA09_5000_0301.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e5bee1081af9831ecfeff19144aa68568386b8d461c40f91572cff6862d153c5"
+    },
+    {
+      "href": "./CA09_5000_0302.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220c85998e9eabd352d86b082bef1b3d00200a7f7c5206613877d4adb5aaf366aa9"
+    },
+    {
+      "href": "./CA09_5000_0303.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200d581e5815a9e34b8522862740daab4699c6983d09274b96c47a21a0dda42992"
+    },
+    {
+      "href": "./CA09_5000_0304.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122006b74108d0c284cebf4c3191d98ae9567567aa106e41025055ba2ef8a48496c4"
+    },
+    {
+      "href": "./CA09_5000_0305.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12204c055ff98e0d507d83d00f0ef9a6b1c130d4108d18a38e0bd15b143e4c4a534e"
+    },
+    {
+      "href": "./CA09_5000_0306.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122015b9a591c2ae0ab54bb1216ae088998da4cdd2aa121f14bffd06fbd7e00ac565"
+    },
+    {
+      "href": "./CA09_5000_0307.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220553265555a2d0c6841d65cca8982b49086b92c8308884e14b873d136c7cba5ae"
+    },
+    {
+      "href": "./CA09_5000_0308.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122077ac314585f99c99b75ecda47f6efb2cdda1aa67b3315464effc1a00a4117b7b"
+    },
+    {
+      "href": "./CA09_5000_0309.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220176ab32a6e480c81367a86a8fc22e94c792e53bf1c13fcd52de0ff41908df0f2"
+    },
+    {
+      "href": "./CA09_5000_0310.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a694bcac9dfedc8e522c1f32df115e49fb964acfd24a79a1a3167ada423619a2"
+    },
+    {
+      "href": "./CA09_5000_0401.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e3a7e3310416733ad1cbc8a0d4b7b2f3de95c30da1135333ae26fe999fd62b61"
+    },
+    {
+      "href": "./CA09_5000_0402.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220fda1338e97085730bbc0a022935b6619aea5fd821826c8c28d291d32b0325400"
+    },
+    {
+      "href": "./CA09_5000_0403.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e5d382e03669507cb6625205f3b3f2d0412b4624e434637e11157f3ceb5d3239"
+    },
+    {
+      "href": "./CA09_5000_0404.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12202e7ab671dfde69e46abb5845cfa09fd4b0d11fdd14b90d37d89197e82fac53c8"
+    },
+    {
+      "href": "./CA09_5000_0405.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220385fcc8b3236c3a93e012eb095e9b9adf787d348b30760588bc84e33df7b996d"
+    },
+    {
+      "href": "./CA09_5000_0406.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220022cfe431f09d562a60ba10c7b5bfadde7cd87f4ad34e2a3b6d4d3244bddea50"
+    },
+    {
+      "href": "./CA09_5000_0407.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220caf55b78701014fcc636ea1f0eaca22320c21e1b7066c8dc2cf60c8cd2bc1ed3"
+    },
+    {
+      "href": "./CA09_5000_0408.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206baae01d15f5355330fd1d93beb120be8bd26a27c0dc742650b64ae46883a267"
+    },
+    {
+      "href": "./CA09_5000_0409.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a27c8ab9d87a8753f67ebbe1a75df3237162780783af9ed7db559ceaac28dd3d"
+    },
+    {
+      "href": "./CA09_5000_0410.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122089dc1fa2b6a61f1f5e1d7b0a5bedd65df9a55c614085879a29ef8831876ccf89"
+    },
+    {
+      "href": "./CA09_5000_0501.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220da5fe6b1ceab7c36037cc6ea28ca48850aa0b4edf1c70df828764ded57039e06"
+    },
+    {
+      "href": "./CA09_5000_0502.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122058f184d8a5f0ddb82e39310d4a90dc74a31fa9a2cd8dc16513c4e0d4c27a9b16"
+    },
+    {
+      "href": "./CA09_5000_0503.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200ffff2fa56f3e9e7a5862b42b7da03ae4d1fabe3069c21a793b1000843ea97e4"
+    },
+    {
+      "href": "./CA09_5000_0504.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220d1687352890f23a38089a4388dfaf1f73783d70eb5925dfaf94dff185669de34"
+    },
+    {
+      "href": "./CA09_5000_0505.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200b1d05a0b0f1200afd05a76bad894b5cf92b6b0f2b8ce9c64f75be0ab7c91937"
+    },
+    {
+      "href": "./CA09_5000_0506.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122066682860b23e3ca3ff0690df327be121a69135c8c8bf38f22d7d8941a17fca1c"
+    },
+    {
+      "href": "./CA09_5000_0507.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b9a2a7a3c46397eadab60bbf1f0b7ca841357ef698089141a62a0c467006904e"
+    },
+    {
+      "href": "./CA09_5000_0508.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12207dbb8909ce1d90e7712f1ed112f09723e49ae4b65dc05b1571f887731b3421e8"
+    },
+    {
+      "href": "./CA09_5000_0509.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220d9e3c214e7bb13ee427e5878e02a981dcac342db74d43e6c46c0fedca1693e56"
+    },
+    {
+      "href": "./CA09_5000_0510.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12209e9132b92cdf8ba5b89f234dab6792f9c72651397390b1e53b9cf86f0466905d"
+    },
+    {
+      "href": "./CA09_5000_0601.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12203a7ba921978c6e6ffcc58270ed6c1df1f26e62ba0799b47d6988140335777c24"
+    },
+    {
+      "href": "./CA09_5000_0602.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220ca2803e36c792f1aa82aad7cdfe67b5932623fd8a01f53fe656facb68ad5b375"
+    },
+    {
+      "href": "./CA09_5000_0603.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122076262685f566c699f5afec7c7bb44c12f51ae1b58f0d075a7eef8b8d8a7bd5ba"
+    },
+    {
+      "href": "./CA09_5000_0604.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220793d8a7cf24e5b10aa462af50e5560e30c87a92b6affbb4d539a7f25f1d2df1d"
+    },
+    {
+      "href": "./CA09_5000_0605.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a2903ec96464bcbb3196595ec52a8722a36dc338a603fb28352bc4c25d9603c8"
+    },
+    {
+      "href": "./CA09_5000_0606.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12203cb82e7826d4df13bf20b8df68fb0ca3dec3ceef72e5403476efe602ee80a01c"
+    },
+    {
+      "href": "./CA09_5000_0607.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b711b30b4c037c5cf3befd16151b829b8c82182c679547caad857a5cb1235bff"
+    },
+    {
+      "href": "./CA09_5000_0608.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200845cf372d306ca2a3d8e1059435ec292aec1842ba6e53b7c4c1afcef8b0641f"
+    },
+    {
+      "href": "./CA09_5000_0609.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220c24f7e00319876ca613a30182b5c18cef9536103eb22fe955921f1b736284079"
+    },
+    {
+      "href": "./CA09_5000_0610.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12207859e68e0b2e638078ad9569f590f2402d50de138fc5e02b6e40b5f67595143e"
+    },
+    {
+      "href": "./CA09_5000_0701.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b0e4524356e1d0b163535682ca0227fa93b50c85593eda3a13b992056074291e"
+    },
+    {
+      "href": "./CA09_5000_0702.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122084780e687f6c8aa2e4d0632779cecd5c700cf2d90808f0bf30d7f49fabf63161"
+    },
+    {
+      "href": "./CA09_5000_0703.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12209df2ef1d1eeed9d91c70f48692a17199aa28b53a90af560bae5ed254ade02bf7"
+    },
+    {
+      "href": "./CA09_5000_0704.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b018731268f70acab7803a41644888493fc49bcbc474a62f3bd2456c6d398bf8"
+    },
+    {
+      "href": "./CA09_5000_0705.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220025d3fe63b88f002cd0a1e1dd5d35f181d277f9a90a8e94a5c3361f315db4c00"
+    },
+    {
+      "href": "./CA09_5000_0706.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12200004be6e52540407883d95faaec031a441170aea64cfc7daee7ed65859510809"
+    },
+    {
+      "href": "./CA09_5000_0707.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12209ca6e1e17460d6e97bcb662bb84cec80626de35a1e9166bf838ba7f8fceeafff"
+    },
+    {
+      "href": "./CA09_5000_0708.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e32d85c68658f8cb02e6e87fd0c98aceccec873467989a497e233339157a1519"
+    },
+    {
+      "href": "./CA09_5000_0709.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220976fae73d68fe0e02f4b5365cdbf2abd2cd410abcdda13bc856c5f116aaf6918"
+    },
+    {
+      "href": "./CA09_5000_0801.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12209d68c63eb65898159304bc4307ccb8d66b3854e0780055b6e7fc4024a9844b1c"
+    },
+    {
+      "href": "./CA09_5000_0802.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12201b3b63dd89bfc4d14f66aa73205d56917c988cd6c2bd5337f1e272de86f899ea"
+    },
+    {
+      "href": "./CA09_5000_0803.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220c7aef64793a052348743b01efc981074220e1bce1918616e22e67cc74d23fc3c"
+    },
+    {
+      "href": "./CA09_5000_0804.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f3f56d23544c6cfc0a187f87fe9df8eb1dfc6a2667ce3b6dedfe391ee797e4ca"
+    },
+    {
+      "href": "./CA09_5000_0805.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122052ecdfdec262de832afe422af8b9fab140d344e6220598fe7d73ff7e44f730ea"
+    },
+    {
+      "href": "./CA09_5000_0806.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206944320665ab7659949a59caed470f88e6856609e78fc688d1da6d305d88737c"
+    },
+    {
+      "href": "./CA09_5000_0807.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122044f7f53f14f7e0f9c311adfe162d16848f6fc0902123cdd1cc64b2b8f5579eb0"
+    },
+    {
+      "href": "./CA09_5000_0808.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220da09e4d05314d70e571a4b6a2970a29dac7e13cfe62cbca389724a9911bc14b2"
+    },
+    {
+      "href": "./CA09_5000_0901.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220cb78d368943d908a1e6e4f53c31930605d85c92ccdd912d06655e097dfb6245e"
+    },
+    {
+      "href": "./CA09_5000_0902.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a9f20c51aa5fc5f493dad3f2ba7b4de0d0fa4c670141aa4bfbac369ab39d64e2"
+    },
+    {
+      "href": "./CA09_5000_0903.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122062213e78b6ddf03a1a95fd495aca15b0ec422ee6b84f399996b4cde836d23676"
+    },
+    {
+      "href": "./CA09_5000_0904.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220002c9d2e85db47408d3a9236c7d45b2ad66a282c0f0ba7d52f66f79cafb99318"
+    },
+    {
+      "href": "./CA09_5000_0905.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12203f020ce5369a61f8f4515a7de00377b9829689ebec25a281b54f2982800598d8"
+    },
+    {
+      "href": "./CA09_5000_0906.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206eaf1021826464460281aaa156897157974f55bd3e6a5de77df8311e0497358e"
+    },
+    {
+      "href": "./CA09_5000_0907.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220599529df8e83d66dab7232d0721dd788d19ae14de994864c330e474b3cdec099"
+    },
+    {
+      "href": "./CA09_5000_1001.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220575887f1dbf175918dd9a9c783996dc7cded6b6ce694b0aac626a226fb404a46"
+    },
+    {
+      "href": "./CA09_5000_1002.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220d045fb8c7cd25dd2f875cc855370a0a87e2e52eaa71ce33b680283c4cea240cf"
+    },
+    {
+      "href": "./CA09_5000_1003.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e051495ba6cd9242fc8d210387b28bf42f7ec50bd7dd91bd52cbc3425d3fa9b4"
+    },
+    {
+      "href": "./CA09_5000_1004.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122027d0b7407a8a670be6944371e87a91ee5c850c60ad2512c601809d28007255bc"
+    },
+    {
+      "href": "./CA09_5000_1005.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220d0d1fdff0ce5dc547d1c6865918b6ae40078cc8a40d2a8519d73ec96994d99fb"
+    },
+    {
+      "href": "./CA09_5000_1006.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220c7ff4e3d866580620d8f39f94c44d27ea33bd2dada117595bf08aefe6d794a5a"
+    },
+    {
+      "href": "./CA09_5000_1007.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220aae8f5e914a032b4975835a556366e053646931d0a228f902ab49ef116f9a6e2"
+    },
+    {
+      "href": "./CA10_5000_0101.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122021ca20b34580a704fd3c52b0076b83e3ce652cbb3086b76443500e8e20f9bdcb"
+    },
+    {
+      "href": "./CA10_5000_0102.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220d9820373cd491b3deb53e4c1d5f7444beb8152486bede97d9c1bb8303909d16c"
+    },
+    {
+      "href": "./CA10_5000_0201.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12208545d70c40526113aad086b9b27afe8c5b33eed72d4c046c57bf0ad3bd4c48ce"
+    },
+    {
+      "href": "./CA10_5000_0202.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206274f944cc37c959084c18b5a2cd6b5ca01513e30d577228c125732df9211259"
+    },
+    {
+      "href": "./CA10_5000_0203.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220801a767ce78dce27ad440e4e64acb3d00b2daea877f06dc77c3ea0d12c79600e"
+    },
+    {
+      "href": "./CA10_5000_0301.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220bbf0c384a1995744dfdc13d3b7aaaeab9794f967578b77ced6e9da545124730a"
+    },
+    {
+      "href": "./CA10_5000_0302.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122065e878c4fb296af6360de6b684c34e71542e6816f1254018b484e57b4e5c3e06"
+    },
+    {
+      "href": "./CA10_5000_0401.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122053827477bf1e6c06198e28b2f40b7b847778d8619245efd6ccae9a96549e72ff"
+    },
+    {
+      "href": "./CA10_5000_0402.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a0a4dcedbc00c6e747b4c956e7ef4b0276c3229becf3592dd9dff79f4decdb89"
+    },
+    {
+      "href": "./CA10_5000_0501.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122039f55f48e9269f1957ad98374fc6054a67655799380e40c13d72564ec994f9c2"
+    },
+    {
+      "href": "./CA10_5000_0601.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220b293b537bb3ff5a94ee11ad6c1bc3a9c48b7dce7347a674fbb2fc36ad62368aa"
+    },
+    {
+      "href": "./CB08_5000_0103.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e7a43b5cf01c7c4deb5b76d2b8f3e77a5fa59ccfb381aae825f80ced2980dc88"
+    },
+    {
+      "href": "./CB08_5000_0104.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12201ec4d23af86a5337b6237a8c808a55bd985bec6fff92f4d72bb642c51ea87a41"
+    },
+    {
+      "href": "./CB08_5000_0105.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f305901b2c02bfbaf5aa500faaa4ec8d4c9cefafcb0620f40a62048f3a665478"
+    },
+    {
+      "href": "./CB08_5000_0106.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220d7962895f06d0538bc64e6b71d84d6e3540314f459b87882359b98cf397af896"
+    },
+    {
+      "href": "./CB08_5000_0107.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12205019e38007d106b9563f0f2d48df254e9a6b74946c495ba641af822ddc9527e5"
+    },
+    {
+      "href": "./CB08_5000_0108.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220343e51d506d3dff50c49c7e7d21ad371c61de1e0aef779f325f7db5d45aca4ae"
+    },
+    {
+      "href": "./CB08_5000_0109.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f190755bf52bc9c325ebf16b9a957fabec90b7f153aaa442083900a0e6281ed8"
+    },
+    {
+      "href": "./CB08_5000_0110.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220818a02766f1832e02e1ce80b4676fcf22969a970c9c70f82338b4fb897282327"
+    },
+    {
+      "href": "./CB08_5000_0207.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12209f83a4f2ea21d69dd47f0803b22eb5930c92561892239e71d56de9aaeb081910"
+    },
+    {
+      "href": "./CB08_5000_0210.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220cca9f07923f29a91799f0f59ea8ff56ca4ead3d0a3053793351e161fa0f1dd3a"
+    },
+    {
+      "href": "./CB08_5000_0310.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f6b16da1b3ba640d01832db943603effea4dc0dd830cc259ab8f9dac236b83b4"
+    },
+    {
+      "href": "./CB08_5000_0410.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12208a5fcd79f0282f6b6c9e30f8e496f4b78d848cbeffbb95f47ef9fc1526dcdec4"
+    },
+    {
+      "href": "./CB09_5000_0101.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12206f147a4071e8abc2ce3348ee155765ed6d1a1c0fd2ef917d6eb9b132ac48f6a7"
+    },
+    {
+      "href": "./CB09_5000_0102.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122011b7cd3ae3ab81ae669638b3e535ba688309a740598c369826c2f3eb1a0d608e"
+    },
+    {
+      "href": "./CB09_5000_0103.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220a4c45171848c9f422af429d59b6b6d6de16730636bcb37b7d8eda50332d71035"
+    },
+    {
+      "href": "./CB09_5000_0104.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122060387ed0463308e8b78e5cfc39970e9854f0816c871c96c9fbc4721ce8d53969"
+    },
+    {
+      "href": "./CB09_5000_0105.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12201c4167b1dea3c3b69437a924693f167c190e94168fe6e3bea74590d71a725bba"
+    },
+    {
+      "href": "./CB09_5000_0106.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220e67fb0b79c1c62ea22c9fe9027b01811489a79fb58a98e0ab50ee1f3401056e9"
+    },
+    {
+      "href": "./CB09_5000_0201.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122054a590aa45506598735a41b2ee4da2f1fd079c80d1275113168e9ae248b6ec73"
+    },
+    {
+      "href": "./CB09_5000_0202.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12201fc47d99b97e0adc0bd55af75ae7926fdd4d100957261c1e77778495ab6a5580"
+    },
+    {
+      "href": "./CB09_5000_0203.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220076a1ef152abdc3e60c966372274526ed50d124925972ed5a3fa385059d5f2a9"
+    },
+    {
+      "href": "./CB09_5000_0204.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122087ae830c6ddf208f4a9c4e14ec0581db9289ca6a27d696a6dbd7e14c41f38ea9"
+    },
+    {
+      "href": "./CB09_5000_0205.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220ba4a385dfd6ce5bdfbcfc7f89c258d6bb05fb96120b509b48e9e171df4af2432"
+    },
+    {
+      "href": "./CB09_5000_0206.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220517b57b3c0874d838b6e8a3424cb95477e3f8d1161144bc5a5204122d9a47875"
+    },
+    {
+      "href": "./CB09_5000_0301.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12209086f68474848fae6def3bc01e0d38faaec405ad3f4e633788540d4fccd608eb"
+    },
+    {
+      "href": "./CB09_5000_0302.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12207787fb5a90aa81f6cd60355c22ed4fe5265dbe6086d310ba2df38d19c714a2e8"
+    },
+    {
+      "href": "./CB09_5000_0303.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12202518328dbb7d80c23a1b183e8b21fae65b0357955f330bb64d9bc8e6f50e6ff0"
+    },
+    {
+      "href": "./CB09_5000_0304.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220c7d5258d1c361ade6856f0d5515087f70d76ac148e6b6817adaf45ae5379157e"
+    },
+    {
+      "href": "./CB09_5000_0305.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220774ca2458e3e6b7ddf86c53f9d1729ddcd34c4228b6698eda2f037f6bb41bb8d"
+    },
+    {
+      "href": "./CB09_5000_0306.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122095eade1ab3e934b137978e74281632721e7b094038e7e319371d07d7607c1ed9"
+    },
+    {
+      "href": "./CB09_5000_0401.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220bfa4072eccb4a73dc0aa645dc5e2b88b7d3097cd53457896baa025e7ac72a157"
+    },
+    {
+      "href": "./CB09_5000_0402.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12201a6bb555ca88e62110f8f8df5e5aabcae2ef1ea8bba8e348a3e2ec0b2fbbcea3"
+    },
+    {
+      "href": "./CB09_5000_0403.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122074fa3c240c932bd623b12938295221d15dd41a4e60d068c1184e87eb27b525a6"
+    },
+    {
+      "href": "./CB09_5000_0404.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12203131ac756f3f806684db4329cd4f8f96f911c2fac99a541d30231ca409e65cdd"
+    },
+    {
+      "href": "./CB09_5000_0405.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220ec6339394299c43dea424e54ed4cdd03f7debb0971f2a3d3fba707411511130b"
+    },
+    {
+      "href": "./CB09_5000_0406.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12208f91363d95e40ba55a8f1234aaf69a118c7c8978767caba96ed3e91d340047c4"
+    },
+    {
+      "href": "./CB09_5000_0407.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122035b1051595892a9e9375b84f1afbecea8e20ed2c299abb49d7a51496831b2901"
+    },
+    {
+      "href": "./CB09_5000_0502.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122077bc38bdcc85e0552067fafbc008be4b4dc1bd6518c0b21cfd70121a5d3f9634"
+    },
+    {
+      "href": "./CB09_5000_0503.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220344b9e61b4c0c303e39efe6757e92204fd10ce74ae19d37263a696026ab5fdf1"
+    },
+    {
+      "href": "./CB09_5000_0504.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "122022e75f7e307e630b59a7b468c6276e10d581b5d019dd59d287d6cfb0efca3219"
+    },
+    {
+      "href": "./CB09_5000_0505.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f8137671f9761f666192a31ea11c64178f47cefc9aeae59c70d4cc86ea848153"
+    },
+    {
+      "href": "./CB09_5000_0506.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220ce45afae82aba3389f4517bac53070cb8a8ec30dd9b9ed343106d7e2aeea0ab6"
+    },
+    {
+      "href": "./CB09_5000_0507.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220f83ba9a62c132a647fdfcce0af400455aa52104f5121f101e785728955568704"
+    },
+    {
+      "href": "./CB09_5000_0605.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "12201cd3c9e46a445448e0371149d297ebb6b4af5b4af6d36545554c2f3e46969ba3"
+    },
+    {
+      "href": "./CB09_5000_0606.json",
+      "rel": "item",
+      "type": "application/geo+json",
+      "file:checksum": "1220dec4e16d8ae91187b6c34ad48a4df1333f56a8f4e04cd449b4ac88254d7df0fa"
+    }
+  ],
+  "providers": [
+    { "name": "Toitū Te Whenua Land Information New Zealand", "roles": ["host", "processor"] },
+    { "name": "Landpro", "roles": ["producer"] },
+    { "name": "Ministry for Cities, Environment, Regions and Transport", "roles": ["licensor"] }
+  ],
+  "linz:lifecycle": "ongoing",
+  "linz:geospatial_category": "ancillary-aerial-photos",
+  "linz:region": "southland",
+  "linz:security_classification": "unclassified",
+  "linz:slug": "hollyford_2025-2026_0.15m",
+  "gsd": 0.15,
+  "created": "2026-12-13T22:48:28Z",
+  "updated": "2026-12-13T22:48:28Z",
+  "linz:geographic_description": "Hollyford",
+  "extent": {
+    "spatial": { "bbox": [[167.7365024, -44.8316789, 168.4225657, -44.2478311]] },
+    "temporal": { "interval": [["2025-10-31T11:00:00Z", "2026-06-27T12:00:00Z"]] }
+  },
+  "assets": {
+    "capture_area": {
+      "href": "./capture-area.geojson",
+      "title": "Capture area",
+      "description": "Boundary of the total capture area for this collection. Excludes nodata areas in the source data. Geometries are simplified.",
+      "type": "application/geo+json",
+      "roles": ["metadata"],
+      "file:checksum": "1220c2933cc40582da3485efc643a9d21e298fe5e7f30e53de85d7b2d24e420e7f92",
+      "file:size": 7900
+    }
+  },
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  ]
+}
